@@ -27,6 +27,9 @@ To jump-start your build this will be a list of parts you will need and in some 
 |------|:------:|-----|-------|
 |PWM Servo motor driver | $12.49 | [Amazon](https://www.amazon.com/dp/B07BRS249H/ref=sspa_dk_detail_0?psc=1&pd_rd_i=B07BRS249H&pd_rd_w=LiigK&pf_rd_p=48d372c1-f7e1-4b8b-9d02-4bd86f5158c5&pd_rd_wg=rMxzG&pf_rd_r=TRR53E6R410T7FTNYKV7&pd_rd_r=0a76d263-2207-4457-84d0-b8b81a1af2cc&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzUkwwWjZIWFRWUkFLJmVuY3J5cHRlZElkPUEwMTUwNDUxMTIySUZXVzlUWUNTVCZlbmNyeXB0ZWRBZElkPUEwMTgwNTAyMTJXWFBJRjFCMzJWNCZ3aWRnZXROYW1lPXNwX2RldGFpbCZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) | |
 | Servo extension cable pack | $7.99 | [Amazon](https://www.amazon.com/dp/B00P6JJFIS/ref=as_li_ss_tl?ie=UTF8&linkCode=sl1&tag=greenrobot0f-20&linkId=ba9bcccac2618ead7b2caf6ece23546f&language=en_US) | |
+| Steering servo 25T 21kg | $17.31 | [HobbyKing](https://hobbyking.com/en_us/trackstar-ts-621mg-digital-1-8-scale-truggy-steering-servo-21-2kg-0-14sec-57g.html) | |
+| 4200mah lipo pack | $39.46| [HobbyKing](https://hobbyking.com/en_us/turnigy-nano-tech-shorty-4200mah-2s2p-65-130c-hardcase-lipo-pack-roar-approved.html) | |
+| 60A 2S-3S Brushed ESC | $17.99 | [HobbyKing](https://hobbyking.com/en_us/hobbywing-quicrun-60a-2s-3s-waterproof-brushed-esc-for-1-10.html?queryID=d1c4f95b5ce775598919639229cfe80a&objectID=5846&indexName=hbk_live_magento_en_us_products) | |
 
 ## Wi-Fi
 | Part | Cost | URL | Notes |
