@@ -21,3 +21,5 @@ to purchase links for additional required hardware
   <li>A micro USB cable capable of supplying 2.5 amps(most micro USB cables are capable. If errors arise a likely cause is the cable</li>
 </ol>
 
+<h4>Downloading Nvidia to 
+
