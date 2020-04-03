@@ -14,5 +14,5 @@ to purchase links for additional required hardware
 <p> After completing installation and first boot, continue to the <strong>Optional</strong> Nvidia SDK Manager section.</p>
 <p><strong>IMPORTANT:</strong> Nvidia SDK Manager requires a running installation of the Ubuntu Linux operating system(Ubuntu 18.04LTS) on the Jetson and host machine in order to use the auto installation feature. The JetPack Installation flashed using Etcher meets this requirement and it is not recommended to use a virtual Ubuntu machine for SDK manager due to restrictions of USB devices on virtual machines. <strong>A first boot of the Jetson is required before using SDK manager</strong>. A guide for dual booting Native Windows and Ubuntu 18.04 without partitioning will be added later. Forgoing the auto installation feature requires jumper headers and significantly more experience using embedded hardware.</p>
 <h2>Nvidia SDK Manager Tutorial: Optional</h2>
-<h4>Perquisites</h4>
+<h3>Perquisites</h3>
 
