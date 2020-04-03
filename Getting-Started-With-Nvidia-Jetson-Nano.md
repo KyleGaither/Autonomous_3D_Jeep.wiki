@@ -14,5 +14,5 @@ to purchase links for additional required hardware
 <p><Download the latest Version of JetPack(4.3 at time of writing) and flash OS using Balena Etcher</p>
 <p><a href="https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write">Nvidia's installation guide</a> covers all platforms and is easy to follow. This tutorial focuses on how to properly use Nvidia SDK Manager to install the DeepStream library on Nano. Learning how to use SDK Manager will make transition to more powerful hardware such as the <strong>Jetson TX2</strong> and <strong>Jetson Xavier</strong> much easier.</p>
 <br><br>
-<p> After completing installation and first boot, continue to the Nvidia SDK Manager section.</p>
-<p><strong>IMPORTANT:</strong> Nvidia SDK Manager requires a running installation of the Ubuntu operating system(Ubuntu 18.04LTS)in order to use the auto installation feature. Forgoing the auto installation feature requires jumper headers and significantly more experience using embedded hardware.</p>
+<p> After completing installation and first boot, continue to the <strong>Optional</strong> Nvidia SDK Manager section.</p>
+<p><strong>IMPORTANT:</strong> Nvidia SDK Manager requires a running installation of the Ubuntu Linux operating system(Ubuntu 18.04LTS)on the Jetson and host machine in order to use the auto installation feature. The JetPack Installation flashed using Etcher meets this requirement  Forgoing the auto installation feature requires jumper headers and significantly more experience using embedded hardware.</p>
