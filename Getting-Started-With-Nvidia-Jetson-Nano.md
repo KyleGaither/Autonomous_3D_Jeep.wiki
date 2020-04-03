@@ -4,7 +4,6 @@
 <br>
 <a href="https://www.nvidia.com/en-us/autonomous-machines/jetson-store/">Link to NVIDIA Jetson Store<a/>
 <br>
-<br>
 <p><strong>NOTE:</strong> The developer kit does not include power supply, camera, or any other accessories.
 See <a href="https://github.com/KyleGaither/Autonomous_3D_Jeep/wiki/Bill-Of-Materials-list">Build of Materials List</a>
 to purchase links for additional required hardware
