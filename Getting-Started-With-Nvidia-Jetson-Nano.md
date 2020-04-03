@@ -9,4 +9,5 @@ to purchase links for additional required hardware
 </p>
 
 <h2>Installing Latest Version of Jetpack for Jetson Nano</h2>
-<p><strong>Option 1:</strong> Download the latest Version of JetPack(4.3 at time of writing) and flash using Balena Etcher</p>
+<p><Download the latest Version of JetPack(4.3 at time of writing) and flash OS using Balena Etcher</p>
+<p>It is recommended to follow Nvidia's installation guide found <a href="https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write">here</a>
