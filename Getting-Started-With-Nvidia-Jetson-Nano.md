@@ -12,5 +12,5 @@ to purchase links for additional required hardware
 
 <h2>Installing Latest Version of Jetpack for Jetson Nano</h2>
 <p><Download the latest Version of JetPack(4.3 at time of writing) and flash OS using Balena Etcher</p>
-<p><a href="https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write">Nvidia's installation guide</a> covers all platforms and is easy to follow. This tutorial focuses on how to properly use Nvidia SDK Manager to install the DeepStream library on Nano. Learning how to use SDK Manager will make transistion to more powerful hardware such as the <strong>Jetson TX2</strong> and <strong>Jetson Xavier</strong> </p>
+<p><a href="https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write">Nvidia's installation guide</a> covers all platforms and is easy to follow. This tutorial focuses on how to properly use Nvidia SDK Manager to install the DeepStream library on Nano. Learning how to use SDK Manager will make transition to more powerful hardware such as the <strong>Jetson TX2</strong> and <strong>Jetson Xavier</strong> much easier.</p>
 
