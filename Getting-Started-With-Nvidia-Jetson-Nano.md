@@ -18,8 +18,7 @@ to purchase links for additional required hardware
 <ol>
   <li>A Host Machine running Ubuntu 18.04LTS </li>
   <li>Jetson Nano with latest Jetpack version installed and <strong>booted at least once.</strong>
-  <p><strong>NOTE:</strong>First Boot means home screen shown below was reached.
-  
+  <p><strong>NOTE:</strong>First Boot means home screen shown below was reached prior to using Nvidia SDK.
   </li>
   <li>A micro USB cable capable of supplying 2.5 amps(most micro USB cables are capable. If errors arise a likely cause is the cable</li>
 </ol>
