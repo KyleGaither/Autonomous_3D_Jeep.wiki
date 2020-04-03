@@ -3,3 +3,5 @@
 <br>
 <a href="https://www.nvidia.com/en-us/autonomous-machines/jetson-store/">Link to NVIDIA Jetson Store<a/>
 <br>
+<p><strong>NOTE:</strong> The developer kit does not include power supply, camera, or any other accessories.
+<a href=>
