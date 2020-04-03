@@ -9,3 +9,4 @@ to purchase links for additional required hardware
 </p>
 
 <h3>Installing Latest Version of Jetpack for Jetson Nano</h3>
+<p><strong>Option 1:</strong> Download the latest Version of JetPack(4.3 at time of writing) and flash using Balena Etcher</p>
