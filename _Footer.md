@@ -1,1 +1,0 @@
-Resource page for Project Documentation, guides, and more!
