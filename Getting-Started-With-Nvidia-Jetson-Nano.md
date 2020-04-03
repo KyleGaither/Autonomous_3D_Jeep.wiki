@@ -1,4 +1,4 @@
-<h3>Where to Buy Nvidia Jetson Nano</h3>
+<h2>Where to Buy Nvidia Jetson Nano</h2>
 <img src="https://www.nvidia.com/content/dam/en-zz/Solutions/intelligent-machines/jetson-store/nvidia-jetson-nano-dev-kit-2c50-D.png" width=540 align="middle">
 <br>
 <a href="https://www.nvidia.com/en-us/autonomous-machines/jetson-store/">Link to NVIDIA Jetson Store<a/>
@@ -8,5 +8,5 @@ See <a href="https://github.com/KyleGaither/Autonomous_3D_Jeep/wiki/Bill-Of-Mate
 to purchase links for additional required hardware
 </p>
 
-<h3>Installing Latest Version of Jetpack for Jetson Nano</h3>
+<h2>Installing Latest Version of Jetpack for Jetson Nano</h2>
 <p><strong>Option 1:</strong> Download the latest Version of JetPack(4.3 at time of writing) and flash using Balena Etcher</p>
