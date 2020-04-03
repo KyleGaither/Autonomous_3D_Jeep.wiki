@@ -24,6 +24,8 @@ to purchase links for additional required hardware
 </ol>
 
 
-<h4>Downloading Nvidia SDK to Host Machine</h4>
-
+<h4>Downloading Nvidia SDK to Ubuntu Host Machine</h4>
+<ol>
+  <li>Download the Nvidia SDK manager from the <a href="https://developer.nvidia.com/embedded/downloads">Jetson     Download Center.</a>
+  </li>
 
