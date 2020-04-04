@@ -19,7 +19,8 @@ for purchase links to additional required hardware
   <li>A Host Machine running Ubuntu 18.04LTS </li>
   <li>Jetson Nano with latest Jetpack version installed and <strong>booted at least once.</strong>
   <p><strong>NOTE:</strong> First Boot means home screen shown below was reached prior to using Nvidia SDK. This means a username and password was created. Username and password is needed for auto-installation feature
-<a href=""
+  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/firstBoot_homescreen.png?raw=true">
+  </p>
   </li>
   <li>A micro USB cable. If powering the nano from micro USB, ensure the cable is capable of supplying 2.5 amps and can transmit data. The micro USB cable is used by the SDK Manager for local communication protocol. </li>
 </ol>
