@@ -33,3 +33,8 @@ for purchase links to additional required hardware
   </li>
 </ul>
 
+<h4>Flashing Jetson Nano OS with DeepStream Using NVIDIA SDK Manager</h4>
+<ol>
+  <li>
+  Open the SDK Manager from the Ubuntu Launchpad located at the bottom left corner of the screen or from the applications folder. A Picture of the Application Logo is shown below.
+  </li>
