@@ -17,6 +17,9 @@ for purchase links to additional required hardware
 <ol>
   <li>
   If SD card is brand new, choose the quick format option. quick format is significantly faster than overwrite format. If SD card has been used as an OS for Raspberry Pi or other applications, choose overwrite format.
+  <p align="center">
+  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/sd-card-formatting.jpg?raw=true">
+  </p>
   </li>
 </ol>
 
