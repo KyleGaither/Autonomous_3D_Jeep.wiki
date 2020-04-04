@@ -37,5 +37,7 @@ for purchase links to additional required hardware
 <ol>
   <li>
   Open the SDK Manager from the Ubuntu Launchpad located at the bottom left corner of the screen or from the applications folder. A Picture of the Application Logo is shown below.
-  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDK_screenshot2.png?raw=true" width=200 align="center">
+  <p align="center">
+  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDK_screenshot2.png?raw=true" width=200>
+  </p>
   </li>
