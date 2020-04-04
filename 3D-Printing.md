@@ -1,5 +1,6 @@
 In order to make 3d printing with MatterHacker's carbon fiber NylonX easier, we're going to walk you through the steps needed to get your profiles correct, and printer tuned to print it the best. 
 <br><br>
+## Slicer: Cura
 If you don't already have Cura slicer installed you can download it [here](https://ultimaker.com/software/ultimaker-cura) from their website. It is free and overall a very good slicer. 
 
 ## Cura Material Settings
