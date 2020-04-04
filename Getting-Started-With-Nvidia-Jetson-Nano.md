@@ -27,8 +27,9 @@ for purchase links to additional required hardware
 
 
 <h4>Downloading Nvidia SDK to Ubuntu Host Machine</h4>
-<ol>
+<ul>
   <li>On Ubuntu Host Machine, Download the Nvidia SDK manager from the <a href="https://developer.nvidia.com/embedded/downloads">Jetson     Download Center.</a>
   <p><strong>IMPORTANT:</strong> An Nvidia Developer Account is required to use SDK Manager. Developer Account is free with a valid email.
   </li>
+</ul>
 
