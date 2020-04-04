@@ -6,7 +6,9 @@ If you don't already have Cura slicer installed you can download it [here](https
 ## Cura Material Settings
 <ol> 
 <li>Navigate to the "Settings" section in the settings of Cura. Then "Extruder 1" -> "materials" -> "Manage Materials".
---insert image here later--
+
+![](https://raw.githubusercontent.com/KyleGaither/Autonomous_3D_Jeep/master/images/cura-settings-steps.png)
+
 There is a difference in filament density for NylonX compared to PLA. NylonX's density is 1.00, whereas PLA's is 1.24. <li>Click "Create" and change the "information" and "Print settings" tabs to the same as the images below.
 --insert image here later--
 </ol>
