@@ -49,10 +49,8 @@ for purchase links to additional required hardware
   <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDKmanagerLogin.png?raw=true" width=600
   </p>
   </li>
+  
+  <li>
   Select the Jetson Nano Developer Kit under the Target Hardware section
   <p align="center">
-  
-  </p>
-  <li>
-  
   </li>
