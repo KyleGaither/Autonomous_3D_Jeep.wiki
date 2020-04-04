@@ -6,7 +6,7 @@
 <br><br>
 <p><strong>NOTE:</strong> The developer kit does not include power supply, camera, or any other accessories.
 See <a href="https://github.com/KyleGaither/Autonomous_3D_Jeep/wiki/Bill-Of-Materials-list">Build of Materials List</a>
-to purchase links for additional required hardware
+for purchase links to additional required hardware
 </p>
 <h2>Installing Latest Version of Jetpack for Jetson Nano</h2>
 <p><Download the latest Version of JetPack(4.3 at time of writing) and flash OS using Balena Etcher</p>
