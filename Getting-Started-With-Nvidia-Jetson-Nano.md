@@ -1,5 +1,7 @@
 <h2>Where to Buy Nvidia Jetson Nano</h2>
-<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/intelligent-machines/jetson-store/nvidia-jetson-nano-dev-kit-2c50-D.png" width=540 align="middle">
+<p align="center">
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/intelligent-machines/jetson-store/nvidia-jetson-nano-dev-kit-2c50-D.png" width=540>
+</p>
 <br>
 <br>
 <a href="https://www.nvidia.com/en-us/autonomous-machines/jetson-store/">Link to NVIDIA Jetson Store<a/>
