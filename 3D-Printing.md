@@ -1,4 +1,4 @@
-<h1>Printing with MatterHackers NylonX</h1>
+<h1 align="center">Printing with MatterHackers NylonX</h1>
 <p align="center">
 <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/NylonX.png?raw=true" height=300>
 </p>
