@@ -45,6 +45,6 @@ for purchase links to additional required hardware
   <li>
   Login to SDK Manager using Nvidia Developer Account. A screen shot of the login screen is shown below.
   <p align="center">
-  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDKmanagerLogin.png?raw=true" width=400
+  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDKmanagerLogin.png?raw=true" width=600
   </p>
   </li>
