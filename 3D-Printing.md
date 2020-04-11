@@ -12,13 +12,12 @@ If you don't already have Cura slicer installed you can download it [here](https
 <li>Navigate to the "Settings" section in the settings of Cura. Then "Extruder 1" -> "materials" -> "Manage Materials".
 
 <p>
-<img src="https://raw.githubusercontent.com/KyleGaither/Autonomous_3D_Jeep/master/images/cura-settings-steps.png" width="50%" height="50%">
+<img src="https://raw.githubusercontent.com/KyleGaither/Autonomous_3D_Jeep/master/images/cura-settings-steps.png" width="100%" height="100%">
 </p>
 
 There is a difference in filament density for NylonX compared to PLA. NylonX's density is 1.00, whereas PLA's is 1.24. <li>Click "Create" and change the "information" and "Print settings" tabs to the same as the images below.
 <p>
-<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/cura-information.png" width="50%" height="50%">
-<img arc="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/cura-print-settings.png"width="50%" height="50%">
+<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/cura-settings-combined.png" width="100%" height="100%">
 </p>
 </ol>
  
@@ -48,7 +47,19 @@ There is a difference in filament density for NylonX compared to PLA. NylonX's d
 * Fan Speed: 100% (NOTE: It is IMPORTANT this is NOT for cooling the part, but cooling the hotend. The filament is not meant to be cooled by a fan like typical PLA.
 ### Support
 * Generate support: NONE (the build files have build in support for prints)
-### Build PLate Adhesion
+### Build Plate Adhesion
 * Build Plate Adhesion Type: Brim (helps keep the print from curling up)
 
-
+## Printing errors and how to solve them
+<li>The following error occured on our modified Creality CR-10. We believe this error had to do with a bad g-code slice. As you can see one side printed fine, but the other didn't. There were no layer shift in the print to make that a cause of failure. Sometimes these print fails happens and can't be avoided. This happened to be an overnight print. If you can catch a mid-print failing, stop it to reduce the waste of filament. 
+</li>
+<p>
+<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/3dprinting-fail-1.jpg" width="50%" height="50%">
+<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/3dprinting-fail-2.jpg" width="50%" height="50%">
+</p>
+<br>
+<p>The following error is due to a too high nozzle print temperature. We've experienced the best temp to be 255C. However, we have tried 260C and a few degrees hotter. This print was at 260C and maybe running a bit too fast. In order to avoid this issue print with at least 4 top and bottom layers. Also print at 255C and depending on the sixe of print 25mm/s to 40mm/s print speed. 
+<p>
+<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/3dprinting-fail-4.jpg" width="50%" height="50%">
+<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/3dprinting-fail-5.jpg" width="50%" height="50%">
+</p>
