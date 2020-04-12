@@ -1,7 +1,12 @@
-<h1> Welcome to the Autonomous_3D_Jeep wiki! </h1>
-<br>
+
+<h1 align="center"> Welcome to the Autonomous 3D Jeep wiki!</h1>
+
+<p align="center">
+<img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/wiki-homepage-image-banner.png?raw="true" width="100% height="100%">
+</p>
+
 <p> There are many sections divided up to make the build as easy to follow as possible. Below are introductions for the following pages. </p>
-<br>
+
 <h2> 3D Printing </h2>
 <p> If you plan on using MatterHackers NylonX filament at some point in your build (we highly recommend) we have all the settings you will need to print it successfully. We also explain some of the print failures we occurred and how to solve them. </p>
 
