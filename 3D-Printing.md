@@ -4,6 +4,18 @@
 </p>
 In order to make 3d printing with MatterHacker's carbon fiber NylonX easier, we're going to walk you through the steps needed to get your profiles correct, and printer tuned to print it the best. 
 <br><br>
+
+<h2>Marlin 2.0 changes</h2>
+<p>In order to print with this filament there are a few lines at a minimum that you need to change to your printer firmware in order to print correctly. These 2 lines will increase your max temp limits. Other setting changes vary depending on if you have a direct drive setup or not, an ABL sensor, filament runout sensor, etc.</p>
+<p>Line 453 and 461:</p>
+<pre>
+#define HEATER_0_MAXTEMP 300
+</pre>
+<pre>    
+#define BED_MAXTEMP      150
+</pre>
+
+
 <h2> Slicer: Cura </h2>
 If you don't already have Cura slicer installed you can download it <a href="https://ultimaker.com/software/ultimaker-cura">here</a> from their website. It is free and overall a very good slicer. 
 
