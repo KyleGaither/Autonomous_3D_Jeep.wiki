@@ -9,9 +9,7 @@ In order to make 3d printing with MatterHacker's carbon fiber NylonX easier, we'
 <p>In order to print with this filament there are a few lines at a minimum that you need to change to your printer firmware in order to print correctly. These 2 lines will increase your max temp limits. Other setting changes vary depending on if you have a direct drive setup or not, an ABL sensor, filament runout sensor, etc.</p>
 <p>Line 453 and 461:</p>
 <pre>
-#define HEATER_0_MAXTEMP 300
-</pre>
-<pre>    
+#define HEATER_0_MAXTEMP 300 
 #define BED_MAXTEMP      150
 </pre>
 
