@@ -24,44 +24,4 @@ for purchase links to additional required hardware
 </ol>
 
 
-<h2>Nvidia SDK Manager Tutorial: Optional</h2>
-<p><strong>IMPORTANT:</strong> Nvidia SDK Manager requires a running installation of the Ubuntu Linux operating system(Ubuntu 18.04LTS) on the Jetson and host machine in order to use the auto installation feature. The JetPack Installation flashed using Etcher meets this requirement and it is not recommended to use a virtual Ubuntu machine for SDK manager due to restrictions of USB devices on virtual machines. <strong>A first boot of the Jetson is required before using SDK manager</strong>. A guide for dual booting Native Windows and Ubuntu 18.04 without partitioning will be added later. Forgoing the auto installation feature requires jumper headers and significantly more experience using embedded hardware.</p>
-<h3>Perquisites</h3>
-<ol>
-  <li>A Host Machine running Ubuntu 18.04LTS </li>
-  <li>Jetson Nano with latest Jetpack version installed and <strong>booted at least once.</strong>
-  <p><strong>NOTE:</strong> First Boot means home screen shown below was reached prior to using Nvidia SDK. This means a username and password was created. Username and password is needed for auto-installation feature
-  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/firstBoot_homescreen.png?raw=true">
-  </p>
-  </li>
-  <li>A micro USB cable. If powering the nano from micro USB, ensure the cable is capable of supplying 2.5 amps and can transmit data. The micro USB cable is used by the SDK Manager for local communication protocol. </li>
-</ol>
 
-
-<h4>Downloading Nvidia SDK to Ubuntu Host Machine</h4>
-<ul>
-  <li>On Ubuntu Host Machine, Download the Nvidia SDK manager from the <a href="https://developer.nvidia.com/embedded/downloads">Jetson     Download Center.</a>
-  <p><strong>IMPORTANT:</strong> An Nvidia Developer Account is required to use SDK Manager. Developer Account is free with a valid email.
-  </li>
-</ul>
-
-<h4>Flashing Jetson Nano OS with DeepStream Using NVIDIA SDK Manager</h4>
-<ol>
-  <li>
-  Open the SDK Manager from the Ubuntu Launchpad located at the bottom left corner of the screen or from the applications folder. A Picture of the Application Logo is shown below.
-  <p align="center">
-  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDK_screenshot2.png?raw=true" width=200>
-  </p>
-  </li>
-
-  <li>
-  Login to SDK Manager using Nvidia Developer Account. A screen shot of the login screen is shown below.
-  <p align="center">
-  <img src="https://github.com/KyleGaither/Autonomous_3D_Jeep/blob/master/images/SDKmanagerLogin.png?raw=true" width=600
-  </p>
-  </li>
-  
-  <li>
-  Select the Jetson Nano Developer Kit under the Target Hardware section
-  <p align="center">
-  </li>
