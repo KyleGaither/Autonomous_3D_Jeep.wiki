@@ -20,4 +20,4 @@
 <p> The hardware can get a bit confusing at times. In this section, we make it clear where everything plugs into and how to get your hardware working properly. </p>
 
 <h2> Software </h2>
-<p> If you are uncomfortable coming into the project with little or no programming experience, don't worry. We have all the code tested and commented well throughout. We will even walk you through the code to ensure you understand what is happening. </p>
+<p> If you are uncomfortable coming into the project with little or no programming experience, don't worry. We have all the code tested and commented. We will even walk you through the code to ensure you understand what is happening. </p>
