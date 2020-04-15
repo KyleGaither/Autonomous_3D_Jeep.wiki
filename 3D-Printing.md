@@ -61,7 +61,10 @@ There is a difference in filament density for NylonX compared to PLA. NylonX's d
 <li> Build Plate Adhesion Type: Brim (helps keep the print from curling up) </li>
 <br>
 <h2>Drying your NylonX filament</h2>
-<p>It is important to dry your NylonX otherwise it will not print correctly. We recommend the official PrintDry Filament Drying System on <a href="https://www.matterhackers.com/store/l/printdry-filament-drying-system/sk/MNXQRWQC?rcode=PPCADS&gclid=CjwKCAjw1cX0BRBmEiwAy9tKHosrghscUNi6sxr3Z5hE8TWJHhDAZpD7vby6vU-SyuljxkC95FlW0RoCK9QQAvD_BwE"> MatterHacker's website</a>. It is quite expensive at $124.99, but it does include a Filament storage vacuum sealed container with air removal pump.</p>
+<p align="center">
+<img src="https://lh3.googleusercontent.com/EiqlIAlqyfjkRiL9E5qqBJ-nPJ80c2X3rPK4XjaugUhfHqientG1EwgXXvT9qL_4RTkZtFtijPz9_ZKWElcAFpc=w640-h480-p">
+</p>
+<p>It is important to dry your NylonX otherwise it will not print correctly. We recommend the official PrintDry Filament Drying System on. It is quite expensive at $124.99, but it does include a Filament storage vacuum sealed container with air removal pump.</p>
 <p align="center"><img src="https://lh3.googleusercontent.com/DowsecDd91kP0MxZIaXsml8f5DKBDtMnySzFqc_5WakdFyF346ncNrZvyILMvYhBcYxiofMuAX9Y7xWgKlhwsZA=w640-h480-p-rw" width="50%" height="50%">
 <p>However, if your budget is a bit tight for this project there is a cheaper alternative. The Flexzion Dehydrator for food on <a href="https://www.amazon.com/gp/product/B01J51JLCC/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1">amazon</a> will set you back only $40.95 exculding the Filament storage vacuum sealed container that you get with the PrintDry product. You will need to make some minor modifications to it. The dehydrator was meant for food and it therefore has many layers to hold the fruit. You're going to want to cut the layers to the end of the circle and place them back on top of each other. That way you now have abig hole in your filament dryer to put filament in. There are holes on the lid that you can feed your filament out of. </p>
 
